@@ -4,8 +4,12 @@ on:
   # FIXME: manual run
   workflow_dispatch:
   # run daily, 3:00 UTC
-  schedule:
-    - cron: '56 2 * * *'
+  # NOTE: Disabled releasing until new release workflow is merged in. Release freeze is planned over December period.
+  # schedule:
+  #   - cron: '56 2 * * *'
+
+permissions:
+  contents: read
 
 jobs:
   pr-checks:
@@ -13,8 +17,8 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: 'Checkout pulp-ui (main)'
-        uses: actions/checkout@v7
+      - name: Checkout pulp-ui (${{ github.ref }})
+        uses: actions/checkout@v7.0.1
         with:
           ref: 'main'
           fetch-depth: 128
@@ -30,14 +34,14 @@ jobs:
 
       - name: 'Install node 24'
         if: ${{ env.SKIP == 'no' }}
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: '24'
           cache: 'npm'
 
       - name: 'Install python 3.13'
         if: ${{ env.SKIP == 'no' }}
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.13'
 

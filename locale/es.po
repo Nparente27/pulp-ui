@@ -2928,13 +2928,16 @@ msgstr "Error al encontrar la versión del repositorio"
 #: src/actions/deb-repository-delete.tsx
 #: src/actions/file-repository-delete.tsx
 #: src/actions/python-repository-delete.tsx
-#: src/actions/rpm-repository-delete.tsx
 msgid "Failed to list distributions, removing only the repository."
 msgstr "Fallo al listar distribuciones, eliminando solo el repositorio."
 
 #: src/components/role-import-list.tsx
 #~ msgid "Failed to list role imports"
 #~ msgstr ""
+
+#: src/actions/rpm-repository-delete.tsx
+msgid "Failed to list the distributions of repository {name}, so nothing was deleted."
+msgstr ""
 
 #: src/components/lightspeed-modal.tsx
 #~ msgid "Failed to load Ansible Lightspeed information."
@@ -3026,11 +3029,14 @@ msgstr ""
 msgid "Failed to remove {namespace}.{name} v{version} from repository \"{repositoryName}\"."
 msgstr "Error al eliminar {namespace}.{name} v{version} del repositorio \"{repositoryName}\"."
 
+#: src/actions/rpm-repository-delete.tsx
+msgid "Failed to remove a distribution of repository {name}, so the repository was not deleted."
+msgstr ""
+
 #: src/actions/ansible-repository-delete.tsx
 #: src/actions/deb-repository-delete.tsx
 #: src/actions/file-repository-delete.tsx
 #: src/actions/python-repository-delete.tsx
-#: src/actions/rpm-repository-delete.tsx
 msgid "Failed to remove distribution {name}"
 msgstr "No se ha podido eliminar la distribución {name}"
 
@@ -4530,6 +4536,7 @@ msgstr "No existe ninguna versión de {fqn} que coincida con {version_range}."
 
 #: src/components/container-repository-form.tsx
 #: src/components/copy-url.tsx
+#: src/components/maybe-code.tsx
 #: src/components/pulp-labels.tsx
 #: src/components/repository-form.tsx
 #: src/containers/ansible-remote/tab-details.tsx
@@ -5603,11 +5610,14 @@ msgstr "Los remotos aparecerán una vez creados."
 msgid "Removal of {namespace}.{name} v{version} from repository \"{repositoryName}\" started."
 msgstr "Se ha iniciado la eliminación de {namespace}.{name} v{version} del repositorio \"{repositoryName}\"."
 
+#: src/actions/rpm-repository-delete.tsx
+msgid "Removal started for distribution {distributionName}"
+msgstr ""
+
 #: src/actions/ansible-repository-delete.tsx
 #: src/actions/deb-repository-delete.tsx
 #: src/actions/file-repository-delete.tsx
 #: src/actions/python-repository-delete.tsx
-#: src/actions/rpm-repository-delete.tsx
 msgid "Removal started for distribution {name}"
 msgstr "Se ha iniciado la eliminación de la distribución {name}"
 

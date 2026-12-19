@@ -2928,13 +2928,16 @@ msgstr "리포지토리 버전을 찾을 수 없음"
 #: src/actions/deb-repository-delete.tsx
 #: src/actions/file-repository-delete.tsx
 #: src/actions/python-repository-delete.tsx
-#: src/actions/rpm-repository-delete.tsx
 msgid "Failed to list distributions, removing only the repository."
 msgstr "리포지토리만 제거하여 배포를 나열하지 못했습니다."
 
 #: src/components/role-import-list.tsx
 #~ msgid "Failed to list role imports"
 #~ msgstr ""
+
+#: src/actions/rpm-repository-delete.tsx
+msgid "Failed to list the distributions of repository {name}, so nothing was deleted."
+msgstr ""
 
 #: src/components/lightspeed-modal.tsx
 #~ msgid "Failed to load Ansible Lightspeed information."
@@ -3026,11 +3029,14 @@ msgstr ""
 msgid "Failed to remove {namespace}.{name} v{version} from repository \"{repositoryName}\"."
 msgstr "리포지터리 \"{repositoryName}\"에서 {namespace}.{name} v{version} 를 제거하지 못했습니다."
 
+#: src/actions/rpm-repository-delete.tsx
+msgid "Failed to remove a distribution of repository {name}, so the repository was not deleted."
+msgstr ""
+
 #: src/actions/ansible-repository-delete.tsx
 #: src/actions/deb-repository-delete.tsx
 #: src/actions/file-repository-delete.tsx
 #: src/actions/python-repository-delete.tsx
-#: src/actions/rpm-repository-delete.tsx
 msgid "Failed to remove distribution {name}"
 msgstr "배포 {name}를 제거하지 못했습니다"
 
@@ -4530,6 +4536,7 @@ msgstr "{version_range}과 일치하는 {fqn} 버전이 없습니다."
 
 #: src/components/container-repository-form.tsx
 #: src/components/copy-url.tsx
+#: src/components/maybe-code.tsx
 #: src/components/pulp-labels.tsx
 #: src/components/repository-form.tsx
 #: src/containers/ansible-remote/tab-details.tsx
@@ -5603,11 +5610,14 @@ msgstr "생성된 원격이 표시됩니다."
 msgid "Removal of {namespace}.{name} v{version} from repository \"{repositoryName}\" started."
 msgstr "리포지터리 \"{repositoryName}\"에서 {namespace}.{name} v{version} 제거가 시작되었습니다."
 
+#: src/actions/rpm-repository-delete.tsx
+msgid "Removal started for distribution {distributionName}"
+msgstr ""
+
 #: src/actions/ansible-repository-delete.tsx
 #: src/actions/deb-repository-delete.tsx
 #: src/actions/file-repository-delete.tsx
 #: src/actions/python-repository-delete.tsx
-#: src/actions/rpm-repository-delete.tsx
 msgid "Removal started for distribution {name}"
 msgstr "배포 {name} 제거 시작"
 

@@ -1,0 +1,51 @@
+name: Upload SARIF results
+on:
+  workflow_run:
+    workflows: ['Pull Request']
+    types: [completed]
+
+concurrency:
+  group: sarif-upload-${{ github.event.workflow_run.id }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  upload-sarif:
+    if: github.event.workflow_run.conclusion != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+      security-events: write
+    steps:
+      - name: Checkout pulp-ui (${{ github.ref }})
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install node 24
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Find the pull request for this run
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+          OWNER: ${{ github.event.workflow_run.head_repository.owner.login }}
+          BRANCH: ${{ github.event.workflow_run.head_branch }}
+        run: node .github/scripts/find-pull-request.mts >> "$GITHUB_OUTPUT"
+
+      - name: Upload code scanning results
+        if: steps.pr.outputs.number
+        uses: $/.github/actions/upload-code-scanning
+        with:
+          run-id: ${{ github.event.workflow_run.id }}
+          ref: refs/pull/${{ steps.pr.outputs.number }}/head
+          sha: ${{ github.event.workflow_run.head_sha }}

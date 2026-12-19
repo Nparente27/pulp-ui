@@ -1,0 +1,14 @@
+rules:
+  unpinned-uses:
+    config:
+      policies:
+        '*': ref-pin
+  dangerous-triggers:
+    ignore:
+      - sarif-upload.yml:3
+  artipacked:
+    ignore:
+      - cron-release.yml:20
+  adhoc-packages:
+    ignore:
+      - _e2e.yml:43
