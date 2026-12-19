@@ -58,12 +58,6 @@ import {
   PythonRepositoryEdit,
   PythonRepositoryList,
   RPMPackageList,
-  RPMRemoteDetail,
-  RPMRemoteEdit,
-  RPMRemoteList,
-  RPMRepositoryDetail,
-  RPMRepositoryEdit,
-  RPMRepositoryList,
   ReleaseDetail,
   ReleaseList,
   RoleCreate,
@@ -77,6 +71,12 @@ import {
   UserList,
   UserProfile,
 } from 'src/containers';
+import RPMRemoteDetail from 'src/containers/rpm-remote/detail';
+import RPMRemoteEdit from 'src/containers/rpm-remote/edit';
+import RPMRemoteList from 'src/containers/rpm-remote/list';
+import RPMRepositoryDetail from 'src/containers/rpm-repository/detail';
+import RPMRepositoryEdit from 'src/containers/rpm-repository/edit';
+import RPMRepositoryList from 'src/containers/rpm-repository/list';
 import { Paths, formatPath } from 'src/paths';
 import { config } from 'src/ui-config';
 import { loginURL } from 'src/utilities';

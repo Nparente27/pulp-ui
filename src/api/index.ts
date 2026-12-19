@@ -90,9 +90,7 @@ export {
 } from './python-repository';
 export { PythonPackageAPI } from './python-package';
 export { RPMPackageAPI } from './rpm-package';
-export { RPMDistributionAPI } from './rpm-distribution';
-export { RPMRemoteAPI, type RPMRemoteType } from './rpm-remote';
-export { RPMRepositoryAPI, type RPMRepositoryType } from './rpm-repository';
+export { RPMRepositoryAPI } from './rpm-repository';
 export { SignCollectionAPI } from './sign-collections';
 export { SignContainersAPI } from './sign-containers';
 export { SigningServiceAPI, type SigningServiceType } from './signing-service';

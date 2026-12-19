@@ -6,7 +6,7 @@ import {
   rpmRepositoryVersionAddToReleaseAction,
   rpmRepositoryVersionRevertAction,
 } from 'src/actions';
-import { RPMRepositoryAPI } from 'src/api';
+import { RPMRepositoryAPI } from 'src/api/rpm-repository';
 import {
   DateComponent,
   DetailList,
