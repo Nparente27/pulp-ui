@@ -247,13 +247,11 @@ export const RepositoryForm = ({
           </div>
         </>,
       )}
-      {plugin !== 'python' &&
-        plugin !== 'rpm' &&
+
+      {plugin === 'ansible' &&
         formGroup(
-          // putting the plugin check here because private repositories
-          // aren't an RPM concept. It's worth noting that (to my knowledge)
-          // Ansible Galaxy is the only thing that would need the private flag
-          // NP - 2026
+          // `private` is a pulp_ansible repository field; the file, deb, python and
+          // rpm repository serializers have no such field
           'private',
           t`Make private`,
           t`Make the repository private.`,
