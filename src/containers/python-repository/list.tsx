@@ -1,17 +1,15 @@
 import { msg, t } from '@lingui/core/macro';
 import { Td, Tr } from '@patternfly/react-table';
 import { Link } from 'react-router';
+import { pythonRepositoryCreateAction } from 'src/actions/python-repository-create';
+import { pythonRepositoryDeleteAction } from 'src/actions/python-repository-delete';
+import { pythonRepositoryEditAction } from 'src/actions/python-repository-edit';
+import { pythonRepositorySyncAction } from 'src/actions/python-repository-sync';
+import { PythonRemoteAPI } from 'src/api/python-remote';
 import {
-  pythonRepositoryCreateAction,
-  pythonRepositoryDeleteAction,
-  pythonRepositoryEditAction,
-  pythonRepositorySyncAction,
-} from 'src/actions';
-import {
-  PythonRemoteAPI,
   PythonRepositoryAPI,
   type PythonRepositoryType,
-} from 'src/api';
+} from 'src/api/python-repository';
 import {
   DateComponent,
   ListItemActions,

@@ -1,5 +1,5 @@
 import { msg, t } from '@lingui/core/macro';
-import { PythonRepositoryAPI } from 'src/api';
+import { PythonRepositoryAPI } from 'src/api/python-repository';
 import { SyncModal } from 'src/components';
 import { handleHttpError, parsePulpIDFromURL, taskAlert } from 'src/utilities';
 import { Action } from './action';

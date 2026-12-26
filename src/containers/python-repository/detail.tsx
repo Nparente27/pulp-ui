@@ -1,16 +1,13 @@
 import { msg, t } from '@lingui/core/macro';
 import { Trans } from '@lingui/react/macro';
+import { pythonRepositoryDeleteAction } from 'src/actions/python-repository-delete';
+import { pythonRepositoryEditAction } from 'src/actions/python-repository-edit';
+import { pythonRepositorySyncAction } from 'src/actions/python-repository-sync';
+import { PythonRemoteAPI, type PythonRemoteType } from 'src/api/python-remote';
 import {
-  pythonRepositoryDeleteAction,
-  pythonRepositoryEditAction,
-  pythonRepositorySyncAction,
-} from 'src/actions';
-import {
-  PythonRemoteAPI,
-  type PythonRemoteType,
   PythonRepositoryAPI,
   type PythonRepositoryType,
-} from 'src/api';
+} from 'src/api/python-repository';
 import { PageWithTabs } from 'src/components';
 import { Paths, formatPath } from 'src/paths';
 import {

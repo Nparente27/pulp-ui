@@ -1,9 +1,9 @@
 import { msg, t } from '@lingui/core/macro';
+import { PythonDistributionAPI } from 'src/api/python-distribution';
 import {
-  PythonDistributionAPI,
   PythonRepositoryAPI,
   type PythonRepositoryType,
-} from 'src/api';
+} from 'src/api/python-repository';
 import { Page, RepositoryForm } from 'src/components';
 import { Paths, formatPath } from 'src/paths';
 import { parsePulpIDFromURL, taskAlert } from 'src/utilities';

@@ -1,6 +1,6 @@
 import { msg, t } from '@lingui/core/macro';
 import { Td, Tr } from '@patternfly/react-table';
-import { PythonPackageAPI } from 'src/api';
+import { PythonPackageAPI } from 'src/api/python-package';
 import { LazyRepositories, ListPage } from 'src/components';
 
 interface PythonPackage {

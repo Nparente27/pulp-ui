@@ -1,6 +1,7 @@
 import { t } from '@lingui/core/macro';
 import { Td, Tr } from '@patternfly/react-table';
-import { PythonDistributionAPI, type PythonRepositoryType } from 'src/api';
+import { PythonDistributionAPI } from 'src/api/python-distribution';
+import { type PythonRepositoryType } from 'src/api/python-repository';
 import { ClipboardCopy, DateComponent, DetailList } from 'src/components';
 
 interface TabProps {

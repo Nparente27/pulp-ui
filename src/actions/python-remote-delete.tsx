@@ -1,5 +1,5 @@
 import { msg, t } from '@lingui/core/macro';
-import { PythonRemoteAPI } from 'src/api';
+import { PythonRemoteAPI } from 'src/api/python-remote';
 import { DeleteRemoteModal } from 'src/components';
 import {
   handleHttpError,

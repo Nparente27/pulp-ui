@@ -1,6 +1,7 @@
 import { t } from '@lingui/core/macro';
 import { Link } from 'react-router';
-import { type PythonRemoteType, type PythonRepositoryType } from 'src/api';
+import { type PythonRemoteType } from 'src/api/python-remote';
+import { type PythonRepositoryType } from 'src/api/python-repository';
 import { Details, PulpLabels } from 'src/components';
 import { Paths, formatPath } from 'src/paths';
 

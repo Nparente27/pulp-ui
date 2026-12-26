@@ -1,6 +1,7 @@
 import { msg, t } from '@lingui/core/macro';
-import { pythonRemoteDeleteAction, pythonRemoteEditAction } from 'src/actions';
-import { PythonRemoteAPI, type PythonRemoteType } from 'src/api';
+import { pythonRemoteDeleteAction } from 'src/actions/python-remote-delete';
+import { pythonRemoteEditAction } from 'src/actions/python-remote-edit';
+import { PythonRemoteAPI, type PythonRemoteType } from 'src/api/python-remote';
 import { PageWithTabs } from 'src/components';
 import { Paths, formatPath } from 'src/paths';
 import { DetailsTab } from './tab-details';

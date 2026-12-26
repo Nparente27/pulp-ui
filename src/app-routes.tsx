@@ -50,13 +50,6 @@ import {
   NamespaceDetail,
   Partners,
   PulpStatus,
-  PythonPackageList,
-  PythonRemoteDetail,
-  PythonRemoteEdit,
-  PythonRemoteList,
-  PythonRepositoryDetail,
-  PythonRepositoryEdit,
-  PythonRepositoryList,
   RPMPackageList,
   RoleCreate,
   RoleList,
@@ -69,6 +62,13 @@ import {
   UserList,
   UserProfile,
 } from 'src/containers';
+import PythonRemoteDetail from 'src/containers/python-remote/detail';
+import PythonRemoteEdit from 'src/containers/python-remote/edit';
+import PythonRemoteList from 'src/containers/python-remote/list';
+import PythonRepositoryDetail from 'src/containers/python-repository/detail';
+import PythonRepositoryEdit from 'src/containers/python-repository/edit';
+import PythonRepositoryList from 'src/containers/python-repository/list';
+import PythonPackageList from 'src/containers/python/package-list';
 import RPMRemoteDetail from 'src/containers/rpm-remote/detail';
 import RPMRemoteEdit from 'src/containers/rpm-remote/edit';
 import RPMRemoteList from 'src/containers/rpm-remote/list';

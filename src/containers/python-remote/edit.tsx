@@ -1,5 +1,5 @@
 import { msg, t } from '@lingui/core/macro';
-import { PythonRemoteAPI, type PythonRemoteType } from 'src/api';
+import { PythonRemoteAPI, type PythonRemoteType } from 'src/api/python-remote';
 import { Page, RemoteForm } from 'src/components';
 import { Paths, formatPath } from 'src/paths';
 import { parsePulpIDFromURL, taskAlert } from 'src/utilities';

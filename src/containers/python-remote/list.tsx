@@ -1,12 +1,10 @@
 import { msg, t } from '@lingui/core/macro';
 import { Td, Tr } from '@patternfly/react-table';
 import { Link } from 'react-router';
-import {
-  pythonRemoteCreateAction,
-  pythonRemoteDeleteAction,
-  pythonRemoteEditAction,
-} from 'src/actions';
-import { PythonRemoteAPI, type PythonRemoteType } from 'src/api';
+import { pythonRemoteCreateAction } from 'src/actions/python-remote-create';
+import { pythonRemoteDeleteAction } from 'src/actions/python-remote-delete';
+import { pythonRemoteEditAction } from 'src/actions/python-remote-edit';
+import { PythonRemoteAPI, type PythonRemoteType } from 'src/api/python-remote';
 import { CopyURL, ListItemActions, ListPage } from 'src/components';
 import { Paths, formatPath } from 'src/paths';
 import { parsePulpIDFromURL } from 'src/utilities';
