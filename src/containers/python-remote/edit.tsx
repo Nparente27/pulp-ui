@@ -13,7 +13,8 @@ const initialRemote: PythonRemoteType = {
   proxy_url: null,
   download_concurrency: null,
   rate_limit: null,
-
+  // pulp_python's own API default, where pulp_rpm's is immediate
+  policy: 'on_demand',
   hidden_fields: [
     'client_key',
     'proxy_username',

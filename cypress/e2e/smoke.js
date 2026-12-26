@@ -107,6 +107,7 @@ describe('UI smoke tests', () => {
 
     // a Python remote filters what it syncs by project, package type and platform
     cy.contains('button', 'Add remote').click();
+    cy.get('#policy').should('have.value', 'on_demand');
     cy.get('#includes');
     cy.get('#excludes');
     cy.get('#keep_latest_packages');
